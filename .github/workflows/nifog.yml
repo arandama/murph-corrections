@@ -1,0 +1,48 @@
+name: Rebuild national channel list (NIFOG)
+
+# Once a month, fetch the current CISA NIFOG PDF, compile it into nifog.json, and commit only if
+# the sanity checks in tools/build_nifog.py pass and the result changed.
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the current NIFOG
+        run: |
+          curl -sL -A "Mozilla/5.0" https://www.cisa.gov/resources-tools/resources/nifog -o page.html
+          path=$(grep -o 'href="[^"]*NIFOG[^"]*\.pdf"' page.html | head -1 | sed 's/href="//;s/"$//')
+          test -n "$path" || { echo "No NIFOG PDF link found on the CISA page"; exit 1; }
+          echo "Using $path"
+          curl -sL -A "Mozilla/5.0" "https://www.cisa.gov$path" -o nifog.pdf
+          head -c 4 nifog.pdf | grep -q '%PDF' || { echo "Download is not a PDF"; exit 1; }
+      - name: Build
+        run: |
+          pip install pdfplumber
+          python tools/build_nifog.py nifog.pdf nifog.new.json
+      - name: Commit if changed
+        run: |
+          python - <<'PY'
+          import json, os
+          new = json.load(open("nifog.new.json"))["channels"]
+          old = json.load(open("nifog.json"))["channels"]
+          if new == old:
+              print("No change in the channel list."); os.remove("nifog.new.json")
+          else:
+              os.replace("nifog.new.json", "nifog.json"); print("Channel list changed:", len(old), "->", len(new))
+          PY
+          rm -f nifog.pdf page.html nifog.new.json
+          git config user.name "murph-bot"
+          git config user.email "murph-bot@users.noreply.github.com"
+          git add nifog.json
+          git diff --cached --quiet || git commit -m "nifog: rebuilt from CISA NIFOG" && git push

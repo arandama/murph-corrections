@@ -1,0 +1,3007 @@
+{
+"source": "CISA National Interoperability Field Operations Guide (NIFOG)",
+"edition": "NIFOG National Interoperability Field Operations Guide",
+"built": "2026-12-22",
+"channels": [
+{
+"service": "National interop",
+"name": "LLAW1",
+"freq_mhz": 39.46,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Law Enforcement. Mobile transmit 45.86 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LLAW1D",
+"freq_mhz": 39.46,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Law Enforcement. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LFIRE2",
+"freq_mhz": 39.48,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Fire. Mobile transmit 45.88 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LFIRE2D",
+"freq_mhz": 39.48,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Fire. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LLAW3",
+"freq_mhz": 45.86,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Law Enforcement. Mobile transmit 39.46 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LLAW3D",
+"freq_mhz": 45.86,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Law Enforcement. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LFIRE4",
+"freq_mhz": 45.88,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Fire. Mobile transmit 39.48 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "LFIRE4D",
+"freq_mhz": 45.88,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF Low Band National Interoperability Channels. Fire. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.35]"
+},
+{
+"service": "National interop",
+"name": "VCALL10",
+"freq_mhz": 155.7525,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Calling. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.36]"
+},
+{
+"service": "National interop",
+"name": "VTAC11",
+"freq_mhz": 151.1375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.36]"
+},
+{
+"service": "National interop",
+"name": "VTAC12",
+"freq_mhz": 154.4525,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.36]"
+},
+{
+"service": "National interop",
+"name": "VTAC13",
+"freq_mhz": 158.7375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.36]"
+},
+{
+"service": "National interop",
+"name": "VTAC14",
+"freq_mhz": 159.4725,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.36]"
+},
+{
+"service": "National interop",
+"name": "VTAC33",
+"freq_mhz": 159.4725,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater. Mobile transmit 151.1375 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC34",
+"freq_mhz": 158.7375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater. Mobile transmit 154.4525 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC35",
+"freq_mhz": 159.4725,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater. Mobile transmit 158.7375 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC36",
+"freq_mhz": 151.1375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater \u2022. Mobile transmit 159.4725 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC37",
+"freq_mhz": 154.4525,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater \u2022. Mobile transmit 158.7375 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC38",
+"freq_mhz": 158.7375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF High Band National Interoperability Channels. Tactical Repeater \u2022. Mobile transmit 159.4725 MHz. CTCSS/NAC: receive 156.7, transmit 136.5 [NIFOG p.37]"
+},
+{
+"service": "National interop",
+"name": "VTAC17",
+"freq_mhz": 161.85,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF National Interoperability Channels. Tactical. Mobile transmit 157.25 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.38]"
+},
+{
+"service": "National interop",
+"name": "VTAC17D",
+"freq_mhz": 161.85,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal VHF National Interoperability Channels. Tactical. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.38]"
+},
+{
+"service": "National interop",
+"name": "VSAR16",
+"freq_mhz": 155.16,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. SAR Common. CTCSS/NAC: receive 127.3, transmit 127.3 [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE21",
+"freq_mhz": 154.28,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE22",
+"freq_mhz": 154.265,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE23",
+"freq_mhz": 154.295,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE24",
+"freq_mhz": 154.2725,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE25",
+"freq_mhz": 154.2875,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VFIRE26",
+"freq_mhz": 154.3025,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Fire Mutual Aid (Not available in Puerto Rico and the U.S Virgin Islands) [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VMED28",
+"freq_mhz": 155.34,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. EMS Mutual Aid. CTCSS/NAC: receive CSQ, transmit 156.7 [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VMED29",
+"freq_mhz": 155.3475,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. EMS Mutual Aid [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VLAW31",
+"freq_mhz": 155.475,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Law Enforcement Mutual Aid [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "VLAW32",
+"freq_mhz": 155.4825,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Public Safety Mutual Aid and Common Channels. Law Enforcement Mutual Aid [NIFOG p.41]"
+},
+{
+"service": "National interop",
+"name": "IR 12",
+"freq_mhz": 410.8375,
+"mode": "",
+"transmit": "see notes",
+"notes": "Federal / Non-Federal SAR Command Interoperability Plan. Mobile transmit 419.8375 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.42]"
+},
+{
+"service": "National interop",
+"name": "UTAC43",
+"freq_mhz": 453.8625,
+"mode": "",
+"transmit": "see notes",
+"notes": "Federal / Non-Federal SAR Command Interoperability Plan. Mobile transmit 458.8625 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.42]"
+},
+{
+"service": "National interop",
+"name": "8TAC94",
+"freq_mhz": 853.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Federal / Non-Federal SAR Command Interoperability Plan. Mobile transmit 808.0125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.42]"
+},
+{
+"service": "National interop",
+"name": "VHF Marine Ch. 17",
+"freq_mhz": 156.85,
+"mode": "",
+"transmit": "see notes",
+"notes": "Federal / Non-Federal SAR Command Interoperability Plan. CTCSS/NAC: receive CSQ, transmit -------------- [NIFOG p.42]"
+},
+{
+"service": "National interop",
+"name": "NC 1",
+"freq_mhz": 169.5375,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Incident Calling. Mobile transmit 164.7125 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 1",
+"freq_mhz": 170.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Incident Command. Mobile transmit 165.25 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 2",
+"freq_mhz": 170.4125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Medical Evacuation (Direct). Mobile transmit 165.9625 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 3",
+"freq_mhz": 170.6875,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Logistics Control. Mobile transmit 166.575 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 4",
+"freq_mhz": 173.0375,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Interagency Convoy. Mobile transmit 167.325 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 5",
+"freq_mhz": 169.5375,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Incident Calling (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 6",
+"freq_mhz": 170.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Incident Command (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 7",
+"freq_mhz": 170.4125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Medical Evacuation. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 8",
+"freq_mhz": 170.6875,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Logistics Control (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "IR 9",
+"freq_mhz": 173.0375,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Incident Response (IR) Federal Interoperability Channels. Interagency Convoy (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.44]"
+},
+{
+"service": "National interop",
+"name": "LE A",
+"freq_mhz": 167.0875,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Calling (Analog). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 1",
+"freq_mhz": 167.0875,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Analog). Mobile transmit 162.0875 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 2",
+"freq_mhz": 167.25,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 162.2625 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 3",
+"freq_mhz": 167.75,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 162.8375 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 4",
+"freq_mhz": 168.1125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 163.2875 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 5",
+"freq_mhz": 168.4625,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 163.425 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 6",
+"freq_mhz": 167.25,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 2). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 7",
+"freq_mhz": 167.75,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 3). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 8",
+"freq_mhz": 168.1125,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 4). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "LE 9",
+"freq_mhz": 168.4625,
+"mode": "",
+"transmit": "see notes",
+"notes": "VHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 5). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.45]"
+},
+{
+"service": "National interop",
+"name": "NC 2",
+"freq_mhz": 410.2375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Incident Calling. Mobile transmit 419.2375 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 10",
+"freq_mhz": 410.4375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Ad hoc Assignment. Mobile transmit 419.4375 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 11",
+"freq_mhz": 410.6375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Ad hoc Assignment. Mobile transmit 419.6375 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 13",
+"freq_mhz": 413.1875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Ad hoc Assignment. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 14",
+"freq_mhz": 413.2125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Interagency Convoy. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 15",
+"freq_mhz": 410.2375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Incident Calling (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 16",
+"freq_mhz": 410.4375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Ad hoc (Direct for IR 10). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 17",
+"freq_mhz": 410.6375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. Ad hoc (Direct for IR 11). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "IR 18",
+"freq_mhz": 410.8375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Incident Response (IR) Federal Interoperability Channels. SAR Incident Command (Direct). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.46]"
+},
+{
+"service": "National interop",
+"name": "LE B",
+"freq_mhz": 414.0375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Calling (Analog). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 10",
+"freq_mhz": 409.9875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Analog). Mobile transmit 418.9875 MHz. CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 11",
+"freq_mhz": 410.1875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 419.1875 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 12",
+"freq_mhz": 410.6125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. Mobile transmit 419.6125 MHz. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 13",
+"freq_mhz": 414.0625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 14",
+"freq_mhz": 414.3125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 15",
+"freq_mhz": 414.3375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical. CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 16",
+"freq_mhz": 409.9875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 10). CTCSS/NAC: receive CSQ, transmit 167.9 [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 17",
+"freq_mhz": 410.1875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 11). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "LE 18",
+"freq_mhz": 410.6125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF Law Enforcement (LE) Federal Interoperability Channels. Tactical (Direct for LE 12). CTCSS/NAC: receive $68F, transmit $68F [NIFOG p.47]"
+},
+{
+"service": "National interop",
+"name": "UCALL40",
+"freq_mhz": 453.2125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Calling. Mobile transmit 458.2125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UCALL40D",
+"freq_mhz": 453.2125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Calling Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UTAC41",
+"freq_mhz": 453.4625,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Tactical Repeater. Mobile transmit 458.4625 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UTAC41D",
+"freq_mhz": 453.4625,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Tactical Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UTAC42",
+"freq_mhz": 453.7125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Tactical Repeater. Mobile transmit 458.7125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UTAC42D",
+"freq_mhz": 453.7125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Tactical Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "UTAC43D",
+"freq_mhz": 453.8625,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal UHF Interoperability Repeater Channels. Tactical Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.49]"
+},
+{
+"service": "National interop",
+"name": "MED-9",
+"freq_mhz": 462.95,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. Mobile transmit 467.95 MHz. CTCSS/NAC: receive See Notes, transmit See Notes [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-9D",
+"freq_mhz": 462.95,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-92",
+"freq_mhz": 462.9625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. Mobile transmit 467.9625 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-92D",
+"freq_mhz": 462.9625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-10",
+"freq_mhz": 462.975,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. Mobile transmit 467.975 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-10D",
+"freq_mhz": 462.975,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-102",
+"freq_mhz": 462.9875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. Mobile transmit 467.9875 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-102D",
+"freq_mhz": 462.9875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Dispatch. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-1",
+"freq_mhz": 463.0,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.0 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-1D",
+"freq_mhz": 463.0,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.50]"
+},
+{
+"service": "National interop",
+"name": "MED-12",
+"freq_mhz": 463.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.0125 MHz. CTCSS/NAC: receive See Notes, transmit See Notes [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-12D",
+"freq_mhz": 463.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-2",
+"freq_mhz": 463.025,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.025 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-2D",
+"freq_mhz": 463.025,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-22",
+"freq_mhz": 463.0375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.0375 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-22D",
+"freq_mhz": 463.0375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-3",
+"freq_mhz": 463.05,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.05 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-3D",
+"freq_mhz": 463.05,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-32",
+"freq_mhz": 463.0625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.0625 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-32D",
+"freq_mhz": 463.0625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.51]"
+},
+{
+"service": "National interop",
+"name": "MED-4",
+"freq_mhz": 463.075,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.075 MHz. CTCSS/NAC: receive See Notes, transmit See Notes [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-4D",
+"freq_mhz": 463.075,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-42",
+"freq_mhz": 463.0875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.0875 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-42D",
+"freq_mhz": 463.0875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-5",
+"freq_mhz": 463.1,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.1 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-5D",
+"freq_mhz": 463.1,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-52",
+"freq_mhz": 463.1125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.1125 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-52D",
+"freq_mhz": 463.1125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-6",
+"freq_mhz": 463.125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.125 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-6D",
+"freq_mhz": 463.125,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.52]"
+},
+{
+"service": "National interop",
+"name": "MED-62",
+"freq_mhz": 463.1375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.1375 MHz. CTCSS/NAC: receive See Notes, transmit See Notes [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-62D",
+"freq_mhz": 463.1375,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-7",
+"freq_mhz": 463.15,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.15 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-7D",
+"freq_mhz": 463.15,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-72",
+"freq_mhz": 463.1625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.1625 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-72D",
+"freq_mhz": 463.1625,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-8",
+"freq_mhz": 463.175,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.175 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-8D",
+"freq_mhz": 463.175,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-82",
+"freq_mhz": 463.1875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical. Mobile transmit 468.1875 MHz. CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "MED-82D",
+"freq_mhz": 463.1875,
+"mode": "",
+"transmit": "see notes",
+"notes": "UHF MED (Medical, EMS) Channels. Medical (Direct). CTCSS/NAC: receive \u201c \u201d, transmit \u201c \u201d [NIFOG p.53]"
+},
+{
+"service": "National interop",
+"name": "7TAC55",
+"freq_mhz": 769.74375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 799.74375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7TAC55D",
+"freq_mhz": 769.74375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7TAC56",
+"freq_mhz": 770.24375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 800.24375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7TAC56D",
+"freq_mhz": 770.24375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7GTAC57",
+"freq_mhz": 770.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Other Public Safety. Mobile transmit 800.99375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7GTAC57D",
+"freq_mhz": 770.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Other Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7MOB59",
+"freq_mhz": 770.89375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Repeater. Mobile transmit 800.89375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7MOB59D",
+"freq_mhz": 770.89375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Repeater. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7LAW61",
+"freq_mhz": 770.39375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7LAW61D",
+"freq_mhz": 770.39375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7LAW62",
+"freq_mhz": 770.49375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. Mobile transmit 800.49375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7LAW62D",
+"freq_mhz": 770.49375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.55]"
+},
+{
+"service": "National interop",
+"name": "7FIRE63",
+"freq_mhz": 769.89375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. Mobile transmit 799.89375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7FIRE63D",
+"freq_mhz": 769.89375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7FIRE64",
+"freq_mhz": 769.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. Mobile transmit 799.99375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7FIRE64D",
+"freq_mhz": 769.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7MED65",
+"freq_mhz": 769.39375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. Mobile transmit 799.39375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7MED65D",
+"freq_mhz": 769.39375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7MED66",
+"freq_mhz": 769.49375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. Mobile transmit 799.49375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7MED66D",
+"freq_mhz": 769.49375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7DATA69",
+"freq_mhz": 770.74375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Data. Mobile transmit 800.74375 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7DATA69D",
+"freq_mhz": 770.74375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Data. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.56]"
+},
+{
+"service": "National interop",
+"name": "7CALL70",
+"freq_mhz": 773.25625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Calling Channel. Mobile transmit 803.25625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7CALL70D",
+"freq_mhz": 773.25625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Calling Channel. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC71",
+"freq_mhz": 773.10625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 803.10625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC71D",
+"freq_mhz": 773.10625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC72",
+"freq_mhz": 773.60625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 803.60625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC72D",
+"freq_mhz": 773.60625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC73",
+"freq_mhz": 774.10625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 804.10625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC73D",
+"freq_mhz": 774.10625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC74",
+"freq_mhz": 774.60625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 804.60625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC74D",
+"freq_mhz": 774.60625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.57]"
+},
+{
+"service": "National interop",
+"name": "7TAC75",
+"freq_mhz": 773.75625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 803.75625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7TAC75D",
+"freq_mhz": 773.75625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7TAC76",
+"freq_mhz": 774.25625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. Mobile transmit 804.25625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7TAC76D",
+"freq_mhz": 774.25625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. General Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7GTAC77",
+"freq_mhz": 774.85625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Other Public Safety. Mobile transmit 804.85625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7GTAC77D",
+"freq_mhz": 774.85625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Other Public Safety. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7MOB79",
+"freq_mhz": 774.50625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Repeater. Mobile transmit 804.50625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7MOB79D",
+"freq_mhz": 774.50625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Repeater. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7LAW81",
+"freq_mhz": 774.00625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. Mobile transmit 804.00625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7LAW81D",
+"freq_mhz": 774.00625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7LAW82",
+"freq_mhz": 774.35625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. Mobile transmit 804.35625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7LAW82D",
+"freq_mhz": 774.35625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Law Enforcement. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.58]"
+},
+{
+"service": "National interop",
+"name": "7FIRE83",
+"freq_mhz": 773.50625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. Mobile transmit 803.50625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7FIRE83D",
+"freq_mhz": 773.50625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7FIRE84",
+"freq_mhz": 773.85625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. Mobile transmit 803.85625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7FIRE84D",
+"freq_mhz": 773.85625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Fire. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7MED86",
+"freq_mhz": 773.00625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. Mobile transmit 803.00625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7MED86D",
+"freq_mhz": 773.00625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7MED87",
+"freq_mhz": 773.35625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. Mobile transmit 803.35625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7MED87D",
+"freq_mhz": 773.35625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. EMS. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7DATA89",
+"freq_mhz": 774.75625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Data. Mobile transmit 804.75625 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7DATA89D",
+"freq_mhz": 774.75625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Interoperability Channels. Mobile Data. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.59]"
+},
+{
+"service": "National interop",
+"name": "7AG58",
+"freq_mhz": 769.13125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. Mobile transmit 799.13125 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG58D",
+"freq_mhz": 769.13125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG60",
+"freq_mhz": 769.63125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. Mobile transmit 799.63125 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG60D",
+"freq_mhz": 769.63125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG67",
+"freq_mhz": 770.13125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. Mobile transmit 800.13125 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG67D",
+"freq_mhz": 770.13125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG68",
+"freq_mhz": 770.63125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground. Mobile transmit 800.63125 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG68D",
+"freq_mhz": 770.63125,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.60]"
+},
+{
+"service": "National interop",
+"name": "7AG78",
+"freq_mhz": 773.11875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. Mobile transmit 803.11875 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG78D",
+"freq_mhz": 773.11875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG80",
+"freq_mhz": 773.61875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. Mobile transmit 803.61875 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG80D",
+"freq_mhz": 773.61875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG87",
+"freq_mhz": 774.11875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. Mobile transmit 804.11875 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG87D",
+"freq_mhz": 774.11875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG88",
+"freq_mhz": 774.61875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air - Ground. Mobile transmit 804.61875 MHz. CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7AG88D",
+"freq_mhz": 774.61875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Nationwide Air-Ground Channels. Air \u2013 Ground (LZ). CTCSS/NAC: receive $F7E, transmit $293 [NIFOG p.61]"
+},
+{
+"service": "National interop",
+"name": "7-US-01",
+"freq_mhz": 769.05625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. Mobile transmit 799.05625 MHz [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "7-US-01D",
+"freq_mhz": 769.05625,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. CTCSS/NAC: receive 156.7 / $F7E, transmit 156.7 / $293 [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "7-US-02",
+"freq_mhz": 769.06875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. Mobile transmit 799.06875 MHz [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "7-US-02D",
+"freq_mhz": 769.06875,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. CTCSS/NAC: receive 156.7 / $F7E, transmit 156.7 / $293 [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "7-US-03",
+"freq_mhz": 774.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. Mobile transmit 804.99375 MHz [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "7-US-03D",
+"freq_mhz": 774.99375,
+"mode": "",
+"transmit": "see notes",
+"notes": "700 MHz Low Power Itinerant Channels (see notes). Low Power - PS. CTCSS/NAC: receive 156.7 / $F7E, transmit 156.7 / $293 [NIFOG p.62]"
+},
+{
+"service": "National interop",
+"name": "8CALL90",
+"freq_mhz": 851.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Calling. Mobile transmit 806.0125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8CALL90D",
+"freq_mhz": 851.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Calling - Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC91",
+"freq_mhz": 851.5125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical. Mobile transmit 806.5125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC91D",
+"freq_mhz": 851.5125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical - Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC92",
+"freq_mhz": 852.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical. Mobile transmit 807.0125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC92D",
+"freq_mhz": 852.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical - Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC93",
+"freq_mhz": 852.5125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical. Mobile transmit 807.5125 MHz. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC93D",
+"freq_mhz": 852.5125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical - Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "National interop",
+"name": "8TAC94D",
+"freq_mhz": 853.0125,
+"mode": "",
+"transmit": "see notes",
+"notes": "Non-Federal 800 MHz Nationwide Mutual Aid Repeater Channels. Tactical - Direct. CTCSS/NAC: receive 156.7, transmit 156.7 [NIFOG p.68]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 01A",
+"freq_mhz": 156.05,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations and Commercial, VTS. Available only in New Orleans/Lower Mississippi area [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 05A",
+"freq_mhz": 156.25,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations or VTS in the Houston, New Orleans and Seattle areas [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 6",
+"freq_mhz": 156.3,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Intership Safety [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 07A",
+"freq_mhz": 156.35,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 8",
+"freq_mhz": 156.4,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial (Intership only) [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 9",
+"freq_mhz": 156.45,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Boater Calling. Commercial and Non- Commercial [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 10",
+"freq_mhz": 156.5,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 11",
+"freq_mhz": 156.55,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial. VTS in selected areas [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 12",
+"freq_mhz": 156.6,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations. VTS in selected areas [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 13",
+"freq_mhz": 156.65,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Intership Navigation Safety (Bridge-to-bridge). Ships >20m length maintain a listening watch on this channel in US waters [NIFOG p.96]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 14",
+"freq_mhz": 156.7,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations. VTS in selected areas [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 15",
+"freq_mhz": 156.75,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Environmental (Receive only). Used by Class C EPIRBs. Receive only [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 16",
+"freq_mhz": 156.8,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "International Distress, Safety and Calling. Ships required to carry radio, USCG, and most coast stations maintain a listening watch on this channel [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 17",
+"freq_mhz": 156.85,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "State & Local Government Maritime Control [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 18A",
+"freq_mhz": 156.9,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 19A",
+"freq_mhz": 156.95,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 20",
+"freq_mhz": 157.0,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations (duplex). Ship receive 161.6 MHz [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 20A",
+"freq_mhz": 157.0,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 21A",
+"freq_mhz": 157.05,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "U.S. Coast Guard only [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 22A",
+"freq_mhz": 157.1,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Coast Guard Liaison and Maritime Safety Information Broadcasts. Broadcasts announced on Ch. 16 [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 23A",
+"freq_mhz": 157.15,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "U.S. Coast Guard only [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 24",
+"freq_mhz": 157.2,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine Operator). Ship receive 161.8 MHz [NIFOG p.97]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 25",
+"freq_mhz": 157.25,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine. Ship receive 161.85 MHz Operator) [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 26",
+"freq_mhz": 157.3,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine Operator). Ship receive 161.9 MHz [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 27",
+"freq_mhz": 157.35,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine. Ship receive 161.95 MHz Operator) [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 28",
+"freq_mhz": 157.4,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine Operator). Ship receive 162.0 MHz [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 63A",
+"freq_mhz": 156.175,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations and Commercial, VTS. Available only in New Orleans/Lower Mississippi area. [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 65A",
+"freq_mhz": 156.275,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 66A",
+"freq_mhz": 156.325,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 67",
+"freq_mhz": 156.375,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial. Used for bridge-to- bridge communications in lower Mississippi River. Intership only. [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 68",
+"freq_mhz": 156.425,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Non-Commercial [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 69",
+"freq_mhz": 156.475,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Non-Commercial [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 70",
+"freq_mhz": 156.525,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Digital Selective Calling (voice communications not allowed) [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 71",
+"freq_mhz": 156.575,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Non-Commercial [NIFOG p.98]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 72",
+"freq_mhz": 156.625,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Non-Commercial (intership only) [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 73",
+"freq_mhz": 156.675,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 74",
+"freq_mhz": 156.725,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 77",
+"freq_mhz": 156.875,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Port Operations (intership only) [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 78A",
+"freq_mhz": 156.925,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Non-Commercial [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 79A",
+"freq_mhz": 156.975,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial. Non-Commercial in Great Lakes only [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 80A",
+"freq_mhz": 157.025,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial. Non-Commercial in Great Lakes only [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 81A",
+"freq_mhz": 157.075,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "U.S. Government only - Environmental protection operations. [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 82A",
+"freq_mhz": 157.125,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "U.S. Government only [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 83A",
+"freq_mhz": 157.175,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "U.S. Coast Guard only [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 84",
+"freq_mhz": 157.225,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine. Ship receive 161.825 MHz Operator) [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 85",
+"freq_mhz": 157.275,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine Operator). Ship receive 161.875 MHz [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 86",
+"freq_mhz": 157.325,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine. Ship receive 161.925 MHz Operator) [NIFOG p.99]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 87",
+"freq_mhz": 157.375,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Public Correspondence (Marine Operator) [NIFOG p.100]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch 88",
+"freq_mhz": 157.425,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Commercial, Intership only. [NIFOG p.100]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch AIS 1",
+"freq_mhz": 161.975,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Automatic Identification System (AIS) [NIFOG p.100]"
+},
+{
+"service": "Marine VHF",
+"name": "Ch AIS 2",
+"freq_mhz": 162.025,
+"mode": "NFM",
+"transmit": "see notes",
+"notes": "Automatic Identification System (AIS) [NIFOG p.100]"
+},
+{
+"service": "Business",
+"name": "Itinerant",
+"freq_mhz": 43.04,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IS [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "RED DOT Itinerant",
+"freq_mhz": 151.625,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "Itinerant",
+"freq_mhz": 152.87,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IS [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "GREEN DOT (also MURS)",
+"freq_mhz": 154.6,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "Itinerant",
+"freq_mhz": 451.8,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IS [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "BROWN DOT Itinerant 35w.",
+"freq_mhz": 464.5,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "J DOT",
+"freq_mhz": 467.7625,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "SILVER STAR",
+"freq_mhz": 467.85,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "RED STAR",
+"freq_mhz": 467.9,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Business",
+"name": "Business itinerant",
+"freq_mhz": 469.5,
+"mode": "NFM",
+"transmit": "license required",
+"notes": "Common business frequency, class IB [NIFOG p.103]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 007",
+"freq_mhz": 160.215,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 008",
+"freq_mhz": 160.23,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 009",
+"freq_mhz": 160.245,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 010",
+"freq_mhz": 160.26,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 011",
+"freq_mhz": 160.275,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 012",
+"freq_mhz": 160.29,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 013",
+"freq_mhz": 160.305,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 014",
+"freq_mhz": 160.32,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 015",
+"freq_mhz": 160.335,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 016",
+"freq_mhz": 160.35,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 017",
+"freq_mhz": 160.365,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 018",
+"freq_mhz": 160.38,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 019",
+"freq_mhz": 160.395,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 020",
+"freq_mhz": 160.41,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 021",
+"freq_mhz": 160.425,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 022",
+"freq_mhz": 160.44,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 023",
+"freq_mhz": 160.455,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 024",
+"freq_mhz": 160.47,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 025",
+"freq_mhz": 160.485,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 026",
+"freq_mhz": 160.5,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 027",
+"freq_mhz": 160.515,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 028",
+"freq_mhz": 160.53,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 029",
+"freq_mhz": 160.545,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 030",
+"freq_mhz": 160.56,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 031",
+"freq_mhz": 160.575,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 032",
+"freq_mhz": 160.59,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 033",
+"freq_mhz": 160.605,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 034",
+"freq_mhz": 160.62,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 035",
+"freq_mhz": 160.635,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 036",
+"freq_mhz": 160.65,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 037",
+"freq_mhz": 160.665,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 038",
+"freq_mhz": 160.68,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 039",
+"freq_mhz": 160.695,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 040",
+"freq_mhz": 160.71,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 041",
+"freq_mhz": 160.725,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 042",
+"freq_mhz": 160.74,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 043",
+"freq_mhz": 160.755,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 044",
+"freq_mhz": 160.77,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 045",
+"freq_mhz": 160.785,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 046",
+"freq_mhz": 160.8,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 047",
+"freq_mhz": 160.815,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 048",
+"freq_mhz": 160.83,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 049",
+"freq_mhz": 160.845,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 050",
+"freq_mhz": 160.86,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 051",
+"freq_mhz": 160.875,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 052",
+"freq_mhz": 160.89,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 053",
+"freq_mhz": 160.905,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 054",
+"freq_mhz": 160.92,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 055",
+"freq_mhz": 160.935,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 056",
+"freq_mhz": 160.95,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 057",
+"freq_mhz": 160.965,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 058",
+"freq_mhz": 160.98,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 059",
+"freq_mhz": 160.995,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 060",
+"freq_mhz": 161.01,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 061",
+"freq_mhz": 161.025,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 062",
+"freq_mhz": 161.04,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 063",
+"freq_mhz": 161.055,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 064",
+"freq_mhz": 161.07,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 065",
+"freq_mhz": 161.085,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 066",
+"freq_mhz": 161.1,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 067",
+"freq_mhz": 161.115,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 068",
+"freq_mhz": 161.13,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 069",
+"freq_mhz": 161.145,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 070",
+"freq_mhz": 161.16,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 071",
+"freq_mhz": 161.175,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 072",
+"freq_mhz": 161.19,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 073 (police mutual aid)",
+"freq_mhz": 161.205,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 074",
+"freq_mhz": 161.22,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 075",
+"freq_mhz": 161.235,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 076",
+"freq_mhz": 161.25,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 077",
+"freq_mhz": 161.265,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 078",
+"freq_mhz": 161.28,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 079",
+"freq_mhz": 161.295,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 080",
+"freq_mhz": 161.31,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 081",
+"freq_mhz": 161.325,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 082",
+"freq_mhz": 161.34,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 083",
+"freq_mhz": 161.355,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 084",
+"freq_mhz": 161.37,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 085",
+"freq_mhz": 161.385,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 086",
+"freq_mhz": 161.4,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 087",
+"freq_mhz": 161.415,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 088",
+"freq_mhz": 161.43,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 089",
+"freq_mhz": 161.445,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 090",
+"freq_mhz": 161.46,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 091",
+"freq_mhz": 161.475,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 092",
+"freq_mhz": 161.49,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 093",
+"freq_mhz": 161.505,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 094",
+"freq_mhz": 161.52,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 095",
+"freq_mhz": 161.535,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 096",
+"freq_mhz": 161.55,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad ch 097",
+"freq_mhz": 161.565,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "AAR VHF road channels 160.2150-161.5650 MHz every 15 kHz [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.3250",
+"freq_mhz": 452.325,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.3750",
+"freq_mhz": 452.375,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.4250",
+"freq_mhz": 452.425,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.4750",
+"freq_mhz": 452.475,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.7750",
+"freq_mhz": 452.775,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.8250",
+"freq_mhz": 452.825,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.8750",
+"freq_mhz": 452.875,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Railroad",
+"name": "Railroad UHF 452.9000",
+"freq_mhz": 452.9,
+"mode": "NFM",
+"transmit": "railroad licensees only",
+"notes": "UHF pair; the paired channel is 5 MHz higher [NIFOG p.97]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.1600",
+"freq_mhz": 155.16,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.1750",
+"freq_mhz": 155.175,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2050",
+"freq_mhz": 155.205,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2200",
+"freq_mhz": 155.22,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2350",
+"freq_mhz": 155.235,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2650",
+"freq_mhz": 155.265,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2800",
+"freq_mhz": 155.28,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+},
+{
+"service": "Search and rescue",
+"name": "Land SAR 155.2950",
+"freq_mhz": 155.295,
+"mode": "NFM",
+"transmit": "license or STA required",
+"notes": "Typical land SAR frequencies; use CTCSS 127.3 if required. Not solely SAR: monitor first [NIFOG p.98]"
+}
+]
+}
